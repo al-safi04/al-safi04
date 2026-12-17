@@ -25,6 +25,10 @@ A university learning management system with built-in learning analytics and an 
 A C# app that builds a classroom seating plan by height, with priority seats for students with weak vision or hearing.  
 Hand-written hybrid sort (Quick Sort + Insertion Sort) · CSV import · xUnit + CI
 
+### [Negotiation Agent](https://github.com/al-safi04/NegotiationAgent)
+Two AI agents negotiate price and warranty, built in five versions from a simple reflex agent to a learning agent.  
+Python · Uniform Cost Search · utility trade-offs · opponent modelling · pytest + CI
+
 ## 📫 Contact
 
 - LinkedIn: [linkedin.com/in/abd-alrahman-safi](https://www.linkedin.com/in/abd-alrahman-safi)
