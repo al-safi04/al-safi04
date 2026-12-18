@@ -1,4 +1,4 @@
-# Hi, I'm Abd Alrahman Safi 👋
+# Hi, I'm Abd Alrhman Safi 👋
 
 **Software Engineer · .NET Developer** based in Amman, Jordan.  
 I build back-end and full-stack applications with C#, ASP.NET Core, Blazor and SQL Server, and I enjoy adding data analytics and AI to real products.
