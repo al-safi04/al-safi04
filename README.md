@@ -31,5 +31,5 @@ Python · Uniform Cost Search · utility trade-offs · opponent modelling · pyt
 
 ## 📫 Contact
 
-- LinkedIn: [linkedin.com/in/abd-alrahman-safi](https://www.linkedin.com/in/abd-alrahman-safi)
+- LinkedIn: [linkedin.com/in/abd-alrhman-safi](https://www.linkedin.com/in/abd-alrhman-safi)
 - Email: safiabdalrhman11@gmail.com
